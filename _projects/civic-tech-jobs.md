@@ -97,7 +97,7 @@ technologies:
   - PostgreSQL
   - Django
   - Figma
-  - Vite
+
 tools:
 location:
   - Remote
